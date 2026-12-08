@@ -1,0 +1,12 @@
+node_modules
+.git
+.env
+.env.*
+session
+sessions
+config.json
+bots.json
+tokens.json
+tmp
+temp
+*.log
